@@ -164,6 +164,28 @@
           ]
         }
       ]
+    },
+    "twitter": {
+      "enabled": true,
+      "mode": "apify",
+      "users": [
+        "Ft1hoj",
+        "poteto",
+        "mediastorm_en",
+        "drfeifei",
+        "miles_mazy",
+        "justinsuntron",
+        "zengying1107",
+        "cz_binance",
+        "johnternus"
+      ],
+      "keywords": [],
+      "fetch_limit": 10,
+      "fetch_reply_text": false,
+      "max_replies_per_tweet": 3,
+      "max_tweets_to_expand": 10,
+      "reply_min_likes": 5,
+      "profile": "tech-news"
     }
   },
   "collection": {
