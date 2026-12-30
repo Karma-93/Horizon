@@ -34,6 +34,10 @@
       "finance-news": {
         "threshold": 7.0,
         "topic_dedup": true
+      },
+      "x-feed": {
+        "threshold": 4.0,
+        "topic_dedup": true
       }
     }
   },
@@ -180,12 +184,11 @@
         "johnternus"
       ],
       "keywords": [],
-      "fetch_limit": 10,
+      "fetch_limit": 20,
       "fetch_reply_text": false,
       "max_replies_per_tweet": 3,
       "max_tweets_to_expand": 10,
       "reply_min_likes": 5,
-      "profile": "tech-news"
     }
   },
   "collection": {
@@ -195,6 +198,7 @@
     "max_items": null,
     "profile_order": [
       "tech-news",
+      "x-feed",
       "tech-blog",
       "finance-news"
     ],
