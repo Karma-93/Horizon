@@ -36,7 +36,7 @@
         "topic_dedup": true
       },
       "x-feed": {
-        "threshold": 4.0,
+        "threshold": null,
         "topic_dedup": true
       }
     }
@@ -188,7 +188,8 @@
       "fetch_reply_text": false,
       "max_replies_per_tweet": 3,
       "max_tweets_to_expand": 10,
-      "reply_min_likes": 5
+      "reply_min_likes": 5,
+      "profile": "x-feed"
     }
   },
   "collection": {
